@@ -1,0 +1,80 @@
+import javax.swing.*;
+public class swing {
+    public static void main(String[]args) {
+        JFrame frame = new JFrame("Form");
+        JLabel l = new JLabel("NAME");
+        JTextField t = new JTextField();
+        JButton b = new JButton("OK");
+
+        JLabel l1=new JLabel("SURNAME");
+        JTextField t1=new JTextField();
+
+        l.setBounds(20, 30, 80, 25);
+        t.setBounds(110, 30, 120, 25);
+        b.setBounds(90, 110, 80, 30);
+
+        l1.setBounds(20,70,80,25);
+        t1.setBounds(110,70,120,25);
+
+        frame.add(l);
+        frame.add(t);
+        frame.add(b);
+        frame.add(l1);
+        frame.add(t1);
+
+        frame.setSize(300, 200);
+        frame.setLayout(null);
+        frame.setVisible(true);
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+    }
+}
+
+
+
+//REGISTRATION FORM
+import javax.swing.*;
+public class swing{
+    static void main() {
+        JFrame f=new JFrame("Form");
+        JLabel l=new JLabel("USERNAME");
+        JTextField t=new JTextField();
+
+        JLabel l1=new JLabel("PASSWORD");
+        JTextField t1=new JTextField();
+
+        JLabel l2=new JLabel("COURSE");
+        JTextField t2=new JTextField();
+
+        JLabel l3=new JLabel("E-MAIL");
+        JTextField t3=new JTextField();
+
+        JButton b=new JButton("LOG IN");
+
+        l.setBounds(20,30,80,25);
+        t.setBounds(110,30,120,25);
+
+        l1.setBounds(20,70,80,25);
+        t1.setBounds(110,70,120,25);
+
+        l2.setBounds(20,110,80,25);
+        t2.setBounds(110,110,120,25);
+
+        l3.setBounds(20,150,80,25);
+        t3.setBounds(110,150,120,25);
+
+        b.setBounds(110,200,120,30);
+
+        f.add(l);f.add(t);
+        f.add(b);
+        f.add(l1);f.add(t1);
+        f.add(l2);f.add(t2);
+        f.add(l3);f.add(t3);
+
+        f.setSize(350,300);
+        f.setLayout(null);
+        f.setVisible(true);
+
+        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+    }
+}
+
